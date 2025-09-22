@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: cornsilk;
+        }
+        .bar {
+            display: flex; 
+            align-items: center;
+            background: #222;
+            padding: 10px 20px;
+        }
+        .bar .judul {
+            color: white;
+            font-size: 25px;
+            font-weight: bold;
+        }
+        .isi {
+            color: black;
+            text-decoration: none;
+        }
+        .konten {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 30px;
+        }
+        .gambar {
+            width: 300px;
+            border: 5px solid orange;
+            border-radius: 10px;
+        }
+        .tulisan {
+            max-width: 500px;
+            text-align: left;
+        }
+        
+    </style>
+</head>
+<body>
+    <nav class="bar">
+        <div class="judul"> Komunitas Kucing</div>
+        <ul>
+        <a href="main.html">Home</a>
+        <a href="form.html">Daftar</a>
+        <a href="design.html">Design</a>
+        </ul>
+    </nav>
+    <section class="isi">
+        <h1 style="text-align: center;">Selamat Datang di Komunitas Kucing</h1>
+        <h2>Pendaftaran Komunitas Kucing</h2>
+        <form action="" method="post">
+            <label"> Nama Lengkap</label>
+            <input type="text" name="nama">
+            <label">Tanggal Lahir</label>
+            <input type="date" name="tanggal lahir">
+            <label">Jenis Kelamin</label>
+            <input type="radio" name="gender" value="Laki-Laki">Laki-Laki
+            <input type="radio" name="gender" value="Perempuan">Perempuan
+        </form>
+    </section>
+</body>
+</html>
